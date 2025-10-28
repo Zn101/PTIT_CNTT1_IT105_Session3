@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="b5dmSt_22eBqh5a9kihw">
+    <mxGraphModel dx="568" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-5" value="Actor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="360" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-7" value="Loại" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="360" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-8" value="Use Case" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="360" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-9" value="Khách hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="400" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-11" value="Primary" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="400" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-12" value="- Đăng ký, Đăng nhập tài khoản  &lt;br&gt; - Tìm kiếm món ăn, nhà hàng &lt;br&gt; - Đặt món ăn &lt;br&gt; - Thanh toán đơn hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="400" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-39" value="Nhà hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-40" value="Primary" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="480" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-41" value="- Cập nhật thực đơn &lt;br&gt; - Xác nhận, từ chối đơn hàng &lt;br&gt; - Cập nhật trạng thái chế biến &lt;br&gt; - Xem và phản hồi đánh giá khách hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="480" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-54" value="Quản trị hệ thống" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="560" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-55" value="Secondary" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="560" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-56" value="- Quản lý người dùng&lt;br&gt; - Quản lý dữ liệu đơn hàng &lt;br&gt; - Giải quyết sự cố &lt;br&gt; - Thống kê và báo cáo doanh thu" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="560" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-57" value="Cổng thanh toán" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="640" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-58" value="Secondary" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="640" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-59" value="- Xử lý thanh toán tự động &lt;br&gt; - Xác nhận giao dịch thành công, thất bại &lt;br&gt; - Hoàn tiền khi đơn bị hủy" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="440" y="640" width="240" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

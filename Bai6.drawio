@@ -1,0 +1,13 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="b89j4OYJYb_o7arr3Orh">
+    <mxGraphModel dx="568" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VQJFpX4ODfObkcZt91wq-1" value="Tên Use Case: gửi đánh giá&lt;br&gt;&lt;br&gt;Actors: Khách hàng, hệ thống&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Mục tiêu: Khách hàng gửi đánh giá và nhật xét về món ăn hoặc nhà hàng sau khi đơn hàng hoàn thành&lt;/div&gt;&lt;br&gt;&lt;div&gt;Luồng chính:&lt;/div&gt;&lt;div&gt;1. Khách hàng mở ứng dụng và vào mục lịch sử đơn hàng&lt;/div&gt;&lt;div&gt;2. Hệ thống hiển thị đơn hàng&lt;/div&gt;&lt;div&gt;3. Khách hàng cho đơn hàng một đánh giá&lt;/div&gt;&lt;div&gt;4. Hệ thống lưu đánh giá&lt;/div&gt;&lt;div&gt;5. Đánh giá được hiển thị công khai&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="400" width="560" height="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

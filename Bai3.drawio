@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="b5dmSt_22eBqh5a9kihw">
+    <mxGraphModel dx="568" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-5" value="Use Case A" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="360" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-6" value="Use Case B" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-7" value="Mối quan hệ" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="360" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-8" value="Giải thích" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="360" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-9" value="Đặt hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="400" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-10" value="Kiểm tra giỏ hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="400" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-11" value="include" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="400" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-12" value="Trước khi đặt hàng, hệ thống cần kiểm tra giỏ hàng để biết sản phẩm và số lượng người dùng muốn mua." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="400" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-13" value="Đặt hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="450" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-14" value="Đề xuất hóa đơn" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="450" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-15" value="include" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="450" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-16" value="Khi người dùng hoàn tất đặt hàng, hệ thống tự động sinh và đề xuất hoá đơn thanh toán." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="450" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-17" value="Kiểm tra giỏ hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="500" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-18" value="Đặt hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="500" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-19" value="extend" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="500" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-20" value="Từ quá trình kiểm tra giỏ hàng, người dùng có thể chọn mở rộng hành động để tiến hành đặt hàng." style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="500" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-21" value="Xem đánh giá" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="550" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-22" value="Đặt hàng" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="550" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-23" value="extend" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="550" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E26q9oBNbOwW_VOsz0ig-24" value="&lt;table class=&quot;w-fit min-w-(--thread-content-width)&quot; data-end=&quot;1146&quot; data-start=&quot;139&quot;&gt;&lt;tbody data-end=&quot;1146&quot; data-start=&quot;476&quot;&gt;&lt;tr data-end=&quot;1146&quot; data-start=&quot;979&quot;&gt;&lt;td data-end=&quot;1146&quot; data-start=&quot;1042&quot; data-col-size=&quot;md&quot;&gt;Khi đặt hàng, người dùng có thể tùy chọn xem đánh giá&amp;nbsp;sản phẩm trước khi xác nhận.&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="550" width="240" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
